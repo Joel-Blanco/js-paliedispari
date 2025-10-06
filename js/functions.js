@@ -13,11 +13,12 @@ function isEven(numberToCheck) {
 
 // PALINDROME CHECKER //
 function isPalindrome(word) {
-
   for (let i = 0; i < word.length / 2; i++) {
+
     if (word[i] !== word[word.length - 1 - i]) {
       return false;
+      } else { 
+      return true;
     }
   }
-  return true;
 }
